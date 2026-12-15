@@ -366,18 +366,66 @@ storage later in the course.
 9. On a shared AWS account: verify identity/context first, touch only your own
    `*-` resources, and treat every scale-up as a quota decision.
 
-## 9. End-of-day cost cleanup
+## 9. End-of-day cost cleanup (executed)
 
-The claims data lives in `emptyDir`, so it does not survive the node group
+The claims data lives in `emptyDir`, so it did not survive the node group
 being scaled to 0 — tomorrow I re-seed after capacity is back (via a **Spot**
 node group, since On-Demand scale-up fails on this account's quota).
 
+Confirmed my cluster has exactly one node group, then scaled it down:
+
 ```bash
-# Scale MY node group down (read `aws eks list-nodegroups` first to be sure of names)
+aws eks list-nodegroups --cluster-name nyshada-cluster --region ap-south-1
+```
+
+```json
+{
+    "nodegroups": [
+        "nyshada-nodegroup"
+    ]
+}
+```
+
+```bash
 aws eks update-nodegroup-config --cluster-name nyshada-cluster \
   --nodegroup-name nyshada-nodegroup \
   --scaling-config minSize=0,desiredSize=0 --region ap-south-1
+```
 
-# LAST step only (SSH dies with the instance):
+```json
+{
+    "update": {
+        "id": "d6a20edb-be34-34ef-a69d-f802b78e5e3c",
+        "status": "InProgress",
+        "type": "ConfigUpdate",
+        "params": [
+            { "type": "MinSize", "value": "0" },
+            { "type": "DesiredSize", "value": "0" }
+        ],
+        "createdAt": "2026-12-15T16:56:22.391000+00:00",
+        "errors": []
+    }
+}
+```
+
+```bash
+sleep 60
+aws eks describe-nodegroup --cluster-name nyshada-cluster --nodegroup-name nyshada-nodegroup \
+  --region ap-south-1 --query 'nodegroup.{status:status,desired:scalingConfig.desiredSize,min:scalingConfig.minSize}'
+```
+
+```json
+{
+    "status": "ACTIVE",
+    "desired": 0,
+    "min": 0
+}
+```
+
+All 3 t3.micro nodes terminated — zero node compute overnight. Last command of
+the day stops only my control-box instance (SSH dies with it, so nothing can
+run after this):
+
+```bash
 aws ec2 stop-instances --instance-ids i-0550f2779f8014cf2 --region ap-south-1
 ```
