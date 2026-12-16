@@ -31,7 +31,7 @@ data "aws_ami" "ubuntu" {
 # 4. The guard at the door (AWS calls it a security group).
 #    Anything not on the list below is refused.
 resource "aws_security_group" "door" {
-  name        = "claimdesk-door"
+  name        = "claimdesk-door-nyshada"
   description = "Who may reach the ClaimDesk server"
 
   # In: only web traffic (port 80), and only from your own internet address.
