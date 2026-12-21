@@ -1,0 +1,2 @@
+To set up a new db cluster in a new region and get it working with your claims app today. Also implement hpa and network policies for that app.
+ 
