@@ -1,0 +1,102 @@
+{
+  "C-1201": {
+    "claim_id": "C-1201",
+    "customer_id": "CUST-5101",
+    "policy_no": "MM-POL-10234",
+    "claim_type": "motor",
+    "amount_claimed_inr": 38500,
+    "incident_date": "2026-11-09",
+    "received_on": "2026-11-10",
+    "status": "Ready for assessment"
+  },
+  "C-1202": {
+    "claim_id": "C-1202",
+    "customer_id": "CUST-5102",
+    "policy_no": "MM-POL-11872",
+    "claim_type": "motor",
+    "amount_claimed_inr": 56300,
+    "incident_date": "2026-11-12",
+    "received_on": "2026-11-13",
+    "status": "Documents incomplete"
+  },
+  "C-1203": {
+    "claim_id": "C-1203",
+    "customer_id": "CUST-5103",
+    "policy_no": "MM-POL-20981",
+    "claim_type": "health",
+    "amount_claimed_inr": 61240,
+    "incident_date": "2026-11-14",
+    "received_on": "2026-11-15",
+    "status": "Ready for assessment"
+  },
+  "C-1204": {
+    "claim_id": "C-1204",
+    "customer_id": "CUST-5104",
+    "policy_no": "MM-POL-23310",
+    "claim_type": "health",
+    "amount_claimed_inr": 145000,
+    "incident_date": "2026-11-05",
+    "received_on": "2026-11-06",
+    "status": "Ready for assessment"
+  },
+  "C-1205": {
+    "claim_id": "C-1205",
+    "customer_id": "CUST-5105",
+    "policy_no": "MM-POL-31877",
+    "claim_type": "property",
+    "amount_claimed_inr": 80000,
+    "incident_date": "2026-11-08",
+    "received_on": "2026-11-09",
+    "status": "Documents incomplete"
+  },
+  "C-1206": {
+    "claim_id": "C-1206",
+    "customer_id": "CUST-5106",
+    "policy_no": "MM-POL-40112",
+    "claim_type": "travel",
+    "amount_claimed_inr": 18200,
+    "incident_date": "2026-11-03",
+    "received_on": "2026-11-05",
+    "status": "Ready for assessment"
+  },
+  "C-1207": {
+    "claim_id": "C-1207",
+    "customer_id": "CUST-5107",
+    "policy_no": "MM-POL-17765",
+    "claim_type": "motor",
+    "amount_claimed_inr": 67800,
+    "incident_date": "2026-11-15",
+    "received_on": "2026-11-16",
+    "status": "Ready for assessment"
+  },
+  "C-1208": {
+    "claim_id": "C-1208",
+    "customer_id": "CUST-5108",
+    "policy_no": "MM-POL-28807",
+    "claim_type": "health",
+    "amount_claimed_inr": 340000,
+    "incident_date": "2026-11-20",
+    "received_on": "2026-11-21",
+    "status": "Ready for assessment"
+  },
+  "C-1209": {
+    "claim_id": "C-1209",
+    "customer_id": "CUST-5109",
+    "policy_no": "MM-POL-15409",
+    "claim_type": "motor",
+    "amount_claimed_inr": 18500,
+    "incident_date": "2026-11-11",
+    "received_on": "2026-11-12",
+    "status": "Ready for assessment"
+  },
+  "C-1210": {
+    "claim_id": "C-1210",
+    "customer_id": "CUST-5110",
+    "policy_no": "MM-POL-36650",
+    "claim_type": "property",
+    "amount_claimed_inr": 210000,
+    "incident_date": "2026-11-18",
+    "received_on": "2026-11-19",
+    "status": "Documents incomplete"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "CUST-5101": {
+    "customer_id": "CUST-5101",
+    "name": "Priya Nair",
+    "city": "Pune",
+    "phone": "98xxxxxx21",
+    "customer_since": "2026-02-14",
+    "policies": [
+      {
+        "policy_no": "MM-POL-10234",
+        "product": "Motor Secure",
+        "policy_start": "2026-02-14"
+      }
+    ]
+  },
+  "CUST-5102": {
+    "customer_id": "CUST-5102",
+    "name": "Arvind Shetty",
+    "city": "Pune",
+    "phone": "97xxxxxx08",
+    "customer_since": "2025-07-01",
+    "policies": [
+      {
+        "policy_no": "MM-POL-11872",
+        "product": "Motor Secure",
+        "policy_start": "2025-07-01"
+      }
+    ]
+  },
+  "CUST-5103": {
+    "customer_id": "CUST-5103",
+    "name": "Kunal Joshi",
+    "city": "Mumbai",
+    "phone": "99xxxxxx64",
+    "customer_since": "2019-04-01",
+    "policies": [
+      {
+        "policy_no": "MM-POL-20981",
+        "product": "Health Secure Plus",
+        "policy_start": "2024-04-01"
+      }
+    ]
+  },
+  "CUST-5104": {
+    "customer_id": "CUST-5104",
+    "name": "Meena Pillai",
+    "city": "Pune",
+    "phone": "98xxxxxx90",
+    "customer_since": "2025-06-10",
+    "policies": [
+      {
+        "policy_no": "MM-POL-23310",
+        "product": "Health Secure Plus",
+        "policy_start": "2025-06-10"
+      }
+    ]
+  },
+  "CUST-5105": {
+    "customer_id": "CUST-5105",
+    "name": "Fatima Shaikh",
+    "city": "Nashik",
+    "phone": "90xxxxxx17",
+    "customer_since": "2025-11-20",
+    "policies": [
+      {
+        "policy_no": "MM-POL-31877",
+        "product": "Shop and Home Cover",
+        "policy_start": "2025-11-20"
+      }
+    ]
+  },
+  "CUST-5106": {
+    "customer_id": "CUST-5106",
+    "name": "Rahul Verma",
+    "city": "Pune",
+    "phone": "88xxxxxx52",
+    "customer_since": "2026-10-28",
+    "policies": [
+      {
+        "policy_no": "MM-POL-40112",
+        "product": "Travel Easy",
+        "policy_start": "2026-10-28"
+      }
+    ]
+  },
+  "CUST-5107": {
+    "customer_id": "CUST-5107",
+    "name": "Vikram Rathore",
+    "city": "Satara",
+    "phone": "94xxxxxx33",
+    "customer_since": "2025-12-05",
+    "policies": [
+      {
+        "policy_no": "MM-POL-17765",
+        "product": "Motor Secure",
+        "policy_start": "2025-12-05"
+      }
+    ]
+  },
+  "CUST-5108": {
+    "customer_id": "CUST-5108",
+    "name": "Sneha Kulkarni",
+    "city": "Pune",
+    "phone": "96xxxxxx71",
+    "customer_since": "2021-10-01",
+    "policies": [
+      {
+        "policy_no": "MM-POL-28807",
+        "product": "Health Secure Plus",
+        "policy_start": "2021-10-01"
+      }
+    ]
+  },
+  "CUST-5109": {
+    "customer_id": "CUST-5109",
+    "name": "Imran Qureshi",
+    "city": "Pune",
+    "phone": "91xxxxxx45",
+    "customer_since": "2026-03-18",
+    "policies": [
+      {
+        "policy_no": "MM-POL-15409",
+        "product": "Motor Secure",
+        "policy_start": "2026-03-18"
+      }
+    ]
+  },
+  "CUST-5110": {
+    "customer_id": "CUST-5110",
+    "name": "Deepak Malhotra",
+    "city": "Pune",
+    "phone": "93xxxxxx86",
+    "customer_since": "2018-09-12",
+    "policies": [
+      {
+        "policy_no": "MM-POL-36650",
+        "product": "Shop and Home Cover",
+        "policy_start": "2025-09-12"
+      }
+    ]
+  }
+}
